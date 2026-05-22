@@ -85,7 +85,7 @@ def render_audit_trail(search_queries, urls, snippets):
 
 # ── Sidebar ───────────────────────────────────────────────────────────────────
 with st.sidebar:
-    st.title("🔍 Deep Research")
+    st.title("🔬 MedAI Research")
     st.caption("Multi-source research with citations and conflict detection.")
     st.divider()
 
@@ -115,12 +115,12 @@ with st.sidebar:
                     st.rerun()
 
     st.divider()
-    st.caption("Powered by Gemini 2.0 · Tavily · SentenceTransformers")
+    st.caption("Powered by Groq · Tavily · SentenceTransformers")
 
 
 # ── Main area ─────────────────────────────────────────────────────────────────
 if st.session_state.current_session_id is None:
-    st.title("Deep Research Agent")
+    st.title("MedAI Research Agent")
     st.write(
         "Iterative multi-source research with inline citations, "
         "conflict detection, and session memory."
