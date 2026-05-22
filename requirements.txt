@@ -1,0 +1,29 @@
+# Deep Research Agent — Dependencies
+
+# LLM
+groq>=1.2.0
+
+# Search
+tavily-python>=0.7.24
+
+# Web fetching
+httpx>=0.28.1
+
+# HTML parsing
+beautifulsoup4>=4.14.3
+lxml>=5.2.0
+
+# Embeddings (local, no API needed)
+sentence-transformers>=5.5.1
+
+# Numerical operations
+numpy>=1.26.0
+
+# UI
+streamlit>=1.57.0
+
+# Environment variables
+python-dotenv>=1.0.0
+
+# Tokenization (for token budget enforcement)
+tiktoken>=0.13.0

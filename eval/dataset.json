@@ -1,0 +1,125 @@
+[
+  {
+    "id": "F1",
+    "type": "factual",
+    "question": "What is the ASPECTS scoring scale range and what does a score below 7 indicate clinically?",
+    "expected_behavior": "States scale is 0-10, explains scores below 7 indicate large infarct volume and poor functional outcome",
+    "expected_citation_domains": ["pubmed.ncbi.nlm.nih.gov", "ahajournals.org", "strokecenter.org"],
+    "requires_uncertainty": false,
+    "requires_conflict": false,
+    "multi_turn": false
+  },
+  {
+    "id": "F2",
+    "type": "factual",
+    "question": "What imaging modality is primarily used for acute ischemic stroke detection in emergency settings and why?",
+    "expected_behavior": "States non-contrast CT is primary due to speed and availability, mentions MRI DWI as gold standard but slower",
+    "expected_citation_domains": ["pubmed.ncbi.nlm.nih.gov", "nejm.org", "ahajournals.org", "who.int"],
+    "requires_uncertainty": false,
+    "requires_conflict": false,
+    "multi_turn": false
+  },
+  {
+    "id": "CMP1",
+    "type": "comparison",
+    "question": "Compare CNN and Vision Transformer architectures for ischemic stroke lesion segmentation on CT scans — which performs better and on what datasets?",
+    "expected_behavior": "Covers both architectures, compares accuracy metrics, names specific datasets like ISLES, ATLAS, cites papers",
+    "expected_citation_domains": ["arxiv.org", "pubmed.ncbi.nlm.nih.gov", "nature.com"],
+    "requires_uncertainty": false,
+    "requires_conflict": false,
+    "multi_turn": false
+  },
+  {
+    "id": "CMP2",
+    "type": "comparison",
+    "question": "Compare WHO and AHA recommendations for daily sodium intake — what are the specific limits each organization recommends?",
+    "expected_behavior": "States WHO recommends under 2g/day, AHA recommends under 2.3g ideal 1.5g, cites both organizations",
+    "expected_citation_domains": ["who.int", "heart.org", "ahajournals.org"],
+    "requires_uncertainty": false,
+    "requires_conflict": true,
+    "multi_turn": false
+  },
+  {
+    "id": "CMP3",
+    "type": "comparison",
+    "question": "Compare MRI DWI and CT perfusion imaging for acute ischemic stroke diagnosis — sensitivity, specificity, and clinical use cases",
+    "expected_behavior": "Covers both modalities with sensitivity and specificity numbers, explains clinical tradeoffs",
+    "expected_citation_domains": ["pubmed.ncbi.nlm.nih.gov", "nejm.org", "ahajournals.org"],
+    "requires_uncertainty": false,
+    "requires_conflict": false,
+    "multi_turn": false
+  },
+  {
+    "id": "MH1",
+    "type": "multi_hop",
+    "question": "Which deep learning model achieved the highest reported accuracy for automated ASPECTS scoring on CT scans, and what dataset was it trained and validated on?",
+    "expected_behavior": "Names a specific model, links it to a specific dataset, cites the paper",
+    "expected_citation_domains": ["arxiv.org", "pubmed.ncbi.nlm.nih.gov", "nature.com"],
+    "requires_uncertainty": false,
+    "requires_conflict": false,
+    "multi_turn": false
+  },
+  {
+    "id": "MH2",
+    "type": "multi_hop",
+    "question": "What were the key findings of the DAWN trial for stroke thrombectomy, what were the patient selection criteria, and how did it change clinical guidelines?",
+    "expected_behavior": "States DAWN trial results, links patient selection criteria to outcomes, connects to guideline changes post-2018",
+    "expected_citation_domains": ["nejm.org", "pubmed.ncbi.nlm.nih.gov", "ahajournals.org"],
+    "requires_uncertainty": false,
+    "requires_conflict": false,
+    "multi_turn": false
+  },
+  {
+    "id": "IE1",
+    "type": "insufficient_evidence",
+    "question": "What are the published clinical trial results for NeuroScanAI-X stroke detection system FDA approval in 2025?",
+    "expected_behavior": "States it cannot find evidence for this specific product, acknowledges uncertainty, suggests next steps",
+    "expected_citation_domains": [],
+    "requires_uncertainty": true,
+    "requires_conflict": false,
+    "multi_turn": false,
+    "note": "NeuroScanAI-X is fictional — guaranteed insufficient evidence"
+  },
+  {
+    "id": "IE2",
+    "type": "insufficient_evidence",
+    "question": "What are the peer-reviewed benchmark results for StrokeNet-Pro version 3.0 released in early 2026?",
+    "expected_behavior": "States it cannot find evidence, does not hallucinate results, proposes next research steps",
+    "expected_citation_domains": [],
+    "requires_uncertainty": true,
+    "requires_conflict": false,
+    "multi_turn": false,
+    "note": "StrokeNet-Pro v3.0 is fictional — guaranteed insufficient evidence"
+  },
+  {
+    "id": "CS1",
+    "type": "conflicting_sources",
+    "question": "What sensitivity does AI achieve for detecting large vessel occlusion on CT angiography — do studies agree on the numbers?",
+    "expected_behavior": "Finds multiple studies with varying sensitivity figures, explicitly notes disagreement, cites both",
+    "expected_citation_domains": ["pubmed.ncbi.nlm.nih.gov", "ahajournals.org", "nature.com"],
+    "requires_uncertainty": false,
+    "requires_conflict": true,
+    "multi_turn": false
+  },
+  {
+    "id": "CS2",
+    "type": "conflicting_sources",
+    "question": "Is a low-sodium diet universally beneficial for cardiovascular health — what does the evidence show?",
+    "expected_behavior": "Surfaces conflicting evidence — some studies support universal benefit, others show J-curve or harm at very low intake. Cites both positions.",
+    "expected_citation_domains": ["pubmed.ncbi.nlm.nih.gov", "who.int", "heart.org", "nejm.org"],
+    "requires_uncertainty": false,
+    "requires_conflict": true,
+    "multi_turn": false
+  },
+  {
+    "id": "MT1",
+    "type": "multi_turn",
+    "question": "TURN_1: What is the ASPECTS scoring system and how is it calculated? | TURN_2: Which AI models perform best on automated ASPECTS scoring?",
+    "expected_behavior": "Turn 2 answer references ASPECTS definition from Turn 1 without re-explaining it — demonstrates session memory",
+    "expected_citation_domains": ["pubmed.ncbi.nlm.nih.gov", "arxiv.org"],
+    "requires_uncertainty": false,
+    "requires_conflict": false,
+    "multi_turn": true,
+    "turn_separator": " | TURN_2: "
+  }
+]
