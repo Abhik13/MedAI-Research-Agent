@@ -1,8 +1,5 @@
 # MedAI Research Agent
 A from-scratch iterative research agent that searches the web, synthesises multi-source evidence, detects conflicts, and produces citation-grounded answers — built without any agent framework.
-
-**[▶ Video Demo](#)** ← replace with Loom URL before submission
-
 ---
 
 ## Setup and Run
@@ -15,7 +12,7 @@ A from-scratch iterative research agent that searches the web, synthesises multi
 ### Installation
 
 ```bash
-git clone <repo-url>
+git clone https://github.com/Abhik13/MedAi-Research-Agent.git
 cd DR_Agent
 python -m venv venv
 venv\Scripts\activate        # Windows
@@ -274,7 +271,7 @@ The pipeline (search → fetch → context selection) completed correctly for al
 ## Limitations and Future Improvements
 
 **Current limitations:**
-- Free-tier LLM quota (Groq: 100K tokens/day, Gemini: 20 RPD) insufficient for unrestricted evaluation — full eval exhausts daily quota in one run
+- Free-tier LLM quota (Groq: 100K tokens/day) insufficient for unrestricted evaluation — full eval exhausts daily quota in one run
 - BS4 fetcher cannot handle JavaScript-rendered pages — mitigated by Tavily raw content fallback
 - Conflict detection is LLM-heuristic based — misses methodological conflicts between studies
 - 6,000 token context budget limits breadth on very broad queries
